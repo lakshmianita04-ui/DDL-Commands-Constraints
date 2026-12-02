@@ -8,7 +8,9 @@ Table Creation (CREATE): Write the SQL statements to create a database named
 ⦿ Employees
 create database employee;
 use employee;
+
 Then create columns 
+
 create table Departments(Departments_ID int primary key auto_increment ,
 Departments_name varchar(40) unique not null);
 create table location (Location varchar(50) unique not null,
@@ -25,6 +27,7 @@ create table Employees(
  Location_ID int ,foreign key(Location_ID) references 
  Location(Location_ID)
 );
+
 2.Table Alteration (ALTER): Consider the following scenarios and write the SQL
 statements to alter the structure of the tables accordingly:
 ⦿ Add a new column named "email" to the Employees table to store
@@ -42,15 +45,19 @@ Alter table Employees
 Drop column Age;
 Alter table Employees
 rename column hire_date to date_of_joining;
+
 3. Table Renaming (RENAME): Rewrite the SQL statements to rename the following tables:
 ⦿ Rename the "Departments" table to "Departments_Info".
 ⦿ Rename the "Location" table to "Locations".
 rename table Departments to Departments_Info;
 rename table Location to Locations;
-4. Table Truncation (TRUNCATE): Write an SQL statement to truncate the Employees table.
+
+5. Table Truncation (TRUNCATE): Write an SQL statement to truncate the Employees table.
 Truncate table Employees;
-5. Database & Table Dropping (DROP): Write the SQL statements to drop the Employees table and then the “employee” database.
+
+7. Database & Table Dropping (DROP): Write the SQL statements to drop the Employees table and then the “employee” database.
 drop table Employees;
+
 1. Database Recreation:
 ⦿ Drop the 'employee' database if it exists and recreate it using the provided schema, ensuring that all tables are created with the
 appropriate constraints as instructed.
@@ -67,6 +74,7 @@ Departments_name varchar(40) unique not null);
 ⦿ Implement constraints to prevent the insertion of null and duplicate locations.
 create table location (Location varchar(50) unique not null,
 Location_ID int primary key auto_increment);
+
 4. Employees Table:
 ⦿ Guarantee that each employee has a distinct identifier.
 ⦿ Create a restriction to ensure that the employee's name is always
